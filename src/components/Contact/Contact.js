@@ -1,15 +1,15 @@
 import "./Contact.css";
-import { FaCode, FaGit } from "react-icons/fa";
+import { FaCode } from "react-icons/fa";
 import { FaReact } from "react-icons/fa";
 import { HiOutlinePaintBrush } from "react-icons/hi2";
 import { CgMail } from "react-icons/cg";
 import { FaSquareGithub } from "react-icons/fa6";
 import { IoIosSend } from "react-icons/io";
 import { FaPhoneAlt } from "react-icons/fa";
-import { PiLinkedinLogoFill } from "react-icons/pi";
+
 import { TbApi } from "react-icons/tb";
 import { v4 as uuidv4 } from "uuid";
-import { use, useState } from "react";
+import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import { useRef } from "react";
 
@@ -192,7 +192,7 @@ export default function Contact({ dark, setdark }) {
                       required
                     />
                   </div>
-                  
+
                   <textarea
                     name="message"
                     className="mb-2"
