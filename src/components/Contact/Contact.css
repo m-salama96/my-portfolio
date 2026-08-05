@@ -1,0 +1,143 @@
+.contact {
+  border-top: var(--border-color);
+}
+
+.contact .col1 {
+  background-color: var(--back-color2);
+  border-radius: 12px;
+  border: var(--border-color);
+  padding: 10px;
+  min-width: 310px;
+}
+
+.contact .col1 span {
+  background-color: var(--icon-b-color);
+  padding: 0 10px;
+  font-size: 35px;
+  width: fit-content;
+  height: fit-content;
+  border-radius: 12px;
+  color: #3b82f6;
+}
+
+.contact .col1 .text h4 {
+  font-size: 13px;
+  margin: 0;
+  padding: 0 0 2px 0;
+}
+
+.contact .col1 .text p {
+  font-size: 12px;
+  color: var(--p-color);
+  margin: 0;
+  padding: 0;
+}
+
+.contact .contactlast {
+  background: var(--back-cot-color);
+  border-radius: 10px 10px 0 0;
+  border: var(--border-color);
+  position: relative;
+}
+
+.contact .contactlast .iconcod1 {
+  position: absolute;
+  color: rgb(147, 14, 180);
+  opacity: 0.8;
+  left: 10px;
+  bottom: 50%;
+}
+
+.contact .contactlast .iconcod2 {
+  position: absolute;
+  color: rgb(14, 161, 180);
+  opacity: 0.5;
+  right: 10px;
+  bottom: 50%;
+}
+
+.contact .contactlast .iconcod3 {
+  position: absolute;
+  color: rgb(73, 138, 230);
+  opacity: 0.5;
+  right: 10px;
+  bottom: 30%;
+}
+
+.contact .contactlast .iconcod4 {
+  position: absolute;
+  color: rgb(17, 205, 234);
+  opacity: 0.5;
+  right: 50%;
+  bottom: 50%;
+}
+
+.contact .contactlast .col2 .box1 .pp {
+  max-width: 500px;
+  color: var(--p-color);
+}
+
+.contact .contactlast .col2 a {
+  color: var(--text-color2);
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.contact .contactlast .col2 a span {
+  color: var(--back-color);
+}
+
+.contact .contactlast .col2 a h4 {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-color);
+}
+
+.contact .contactlast .col2 a p {
+  margin: 0;
+  font-size: 12px;
+}
+
+.contact .contactlast .col2 .box2 {
+  background-color: var(--back-color2);
+  border: var(--border-color);
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.contact .contactlast .col2 .box2 input {
+  width: 100%;
+  border-radius: 12px;
+  background-color: var(--back-color2);
+  padding: 5px;
+  border: var(--border-color);
+  caret-color: white;
+  color: var(--text-color);
+}
+
+.contact .contactlast .col2 .box2 textarea {
+  width: 100%;
+  border-radius: 12px;
+  background-color: var(--back-color2);
+  padding: 5px;
+  border: var(--border-color);
+  margin-top: 7px;
+  caret-color: white;
+  color: var(--text-color);
+  resize: none;
+}
+
+@media (max-width: 990px) {
+  .contact .contactlast .col2 .box2 textarea {
+    min-height: 130px;
+  }
+}
+
+.contact .contactlast .col2 .box2 textarea + button {
+  width: fit-content;
+}
+
+.contact .contactlast .col2 .box2 textarea::placeholder,
+.contact .contactlast .col2 .box2 input::placeholder {
+  color: var(--text-color2);
+}

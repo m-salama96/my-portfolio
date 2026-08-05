@@ -1,0 +1,96 @@
+.navbar-brand {
+  margin-bottom: -10px;
+}
+
+.navbar-brand h1 {
+  font-size: 25px;
+  color: var(--text-color);
+}
+
+@media (max-width: 768px) {
+  .navbar-brand h1 {
+    font-size: 15px;
+  }
+}
+
+.navbar-brand h1 span {
+  color: #8b5cf6;
+}
+
+.navbar-brand h1 span:last-child {
+  background: linear-gradient(to right, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.navbar .iconMenuo {
+  font-size: 30px;
+  color: var(--text-color);
+}
+
+.navbar .theme-toggle .btn.theme-active {
+  box-shadow: 0 0 10px rgba(198, 126, 2, 0.968);
+}
+
+.navbar .navbar-toggler:focus {
+  color: none;
+}
+
+.navbar ul li a {
+  position: relative;
+  overflow: hidden;
+  color: var(--text-color);
+}
+
+.navbar ul li a::after {
+  content: "";
+  position: absolute;
+  right: calc(100% + 10px);
+  bottom: 0;
+  background-color: var(--primary-color2);
+  width: 100%;
+  height: 2px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover::after {
+  right: 0 !important;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active,
+.navbar ul li a:focus {
+  color: var(--primary-color2) !important;
+  border-bottom: 1px solid var(--primary-color2);
+}
+
+.navbar .theme-toggle .btn {
+  background-color: var(--back-color2) !important;
+  border: var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .navbar .buttonMode .btnDon {
+    min-width: 100% !important;
+    margin-top: 5px !important;
+  }
+}
+
+@media (max-width: 992px) {
+  .navbar .buttonMode .btnDon {
+    margin-top: 5px !important;
+    min-width: 100% !important;
+  }
+}
+
+.navbar .theme-toggle .btn:first-child {
+  color: #ffa600;
+}
+.navbar .theme-toggle .btn:last-child {
+  color: rgb(16, 191, 235);
+}
+.navbar .theme-toggle .btn:hover {
+  background-color: var(--hover-color) !important;
+}

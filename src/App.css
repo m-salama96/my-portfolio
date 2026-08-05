@@ -1,38 +1,75 @@
+:root {
+  --bg-color: #070b17;
+  --bg-wcolor: #f9f9f9;
+  --text-color2: #b1c3de;
+  --primary-color: #2563eb;
+  --primary-color2: #3b82f6;
+}
+
+#home,
+#about,
+#skills,
+#projects,
+#contact {
+  scroll-margin-top: 70px;
+}
+
+.text-top::after {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background-color: var(--primary-color);
+  left: 50%;
+  bottom: -5px;
+  transform: translateX(-50%);
+}
+
+.text-top + p {
+  color: var(--text-color2) !important;
+  font-size: 18px;
+}
+
 .App {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.dark {
+  background-color: var(--bg-color) !important;
+  color: white !important;
+  --text-color: white !important;
+  --back-color: white;
+  --back-color2: #111827;
+  --border-color: 1px solid rgba(255, 255, 255, 0.096);
+  --d-img: none;
+  --d-img2: block;
+  --icon-b-color: #192644;
+  --hover-color: #05192f;
+  --p-color: #d1d5db;
+  --back-cot-color: linear-gradient(
+    to right,
+    rgb(21, 5, 60),
+    var(--bg-color),
+    var(--bg-color),
+    var(--bg-color),
+    var(--bg-color),
+    var(--bg-color),
+    var(--bg-color),
+    rgb(28, 5, 60)
+  );
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.light {
+  background-color: var(--bg-wcolor) !important;
+  color: black !important;
+  --text-color: black !important;
+  --back-color: #3b82f6;
+  --p-color: #374151;
+  --back-color2: rgb(255, 255, 255);
+  --border-color: 1px solid rgba(4, 0, 0, 0.363);
+  --d-img: block;
+  --d-img2: none;
+  --icon-b-color: white;
+  --hover-color: #05192f;
+  --back-cot-color: white;
 }

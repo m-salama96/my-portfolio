@@ -1,0 +1,118 @@
+.my-skills {
+  border-top: var(--border-color);
+}
+
+.my-skills .btn-group {
+  background-color: var(--back-color2) !important;
+  border-radius: 12px;
+  border: var(--border-color);
+}
+
+.my-skills .btn-group button {
+  padding: 0 15px;
+  border: none;
+  transition: all 0.3s ease;
+  color: var(--text-color);
+}
+
+.my-skills .btn-group button:hover,
+.my-skills .btn-group button.active,
+.my-skills .btn-group button:focus {
+  background-color: var(--primary-color);
+}
+
+.MuiToggleButton-root.Mui-selected {
+  background-color: var(--primary-color) !important;
+  border-radius: 12px;
+  box-shadow: 0 0 10px var(--primary-color);
+  color: white !important;
+}
+
+.my-skills .row .col-5 {
+  background-color: var(--back-color2);
+  border-radius: 12px;
+  border: var(--border-color);
+}
+
+.my-skills .row .col-5 P {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--p-color);
+}
+
+@media (max-width: 768px) {
+  .my-skills .row .col-5 P {
+    font-size: 12px !important;
+  }
+}
+
+.my-skills .row .col-5::after {
+  content: attr(data-text);
+  position: absolute;
+  right: 20px;
+  bottom: 5px;
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 768px) {
+  .my-skills .row .col-5::after {
+    right: 14px;
+  }
+}
+
+.my-skills .row .col-5 .text span {
+  font-size: 50px;
+}
+
+@media (max-width: 768px) {
+  .my-skills .row .col-5 .text span {
+    font-size: 30px !important;
+  }
+}
+
+.my-skills .row .col-5:first-child .text span {
+  color: red;
+}
+
+.my-skills .row .col-5:nth-child(2) .text span {
+  color: rgb(0, 132, 255);
+}
+
+.my-skills .row .col-5:nth-child(3) .text span {
+  color: rgb(223, 200, 48);
+}
+
+.my-skills .row .col-5:nth-child(4) .text span {
+  color: rgb(48, 223, 209);
+}
+
+.my-skills .row .col-5:nth-child(5) .text span {
+  color: rgb(156, 17, 242);
+}
+
+.my-skills .row .col-5:nth-child(6) .text span {
+  color: rgb(0, 132, 255);
+}
+
+.my-skills .row .col-5:nth-child(8) .text span {
+  color: rgb(156, 17, 242);
+}
+
+.my-skills .row .col-5:nth-child(9) .text span {
+  color: rgb(0, 132, 255);
+}
+
+.my-skills .row .col-5:nth-child(10) .text span {
+  color: rgb(48, 223, 209);
+}
+
+.progress-bar {
+  width: 0;
+  transition: width 1.5s ease;
+}
+
+.skill-item.aos-animate .progress-bar {
+  width: var(--progress);
+}
