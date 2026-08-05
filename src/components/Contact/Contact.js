@@ -6,7 +6,6 @@ import { CgMail } from "react-icons/cg";
 import { FaSquareGithub } from "react-icons/fa6";
 import { IoIosSend } from "react-icons/io";
 import { FaPhoneAlt } from "react-icons/fa";
-
 import { TbApi } from "react-icons/tb";
 import { v4 as uuidv4 } from "uuid";
 import { useState } from "react";
